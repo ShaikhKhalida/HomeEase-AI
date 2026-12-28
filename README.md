@@ -14,7 +14,7 @@ A beginner-friendly PHP + MySQL full-stack starter project for XAMPP. Includes r
 3. Start **Apache** and **MySQL**.
 4. Open `http://localhost/phpmyadmin`.
 5. Choose **Import**, select `database.sql`, and click **Import**.
-6. Open `config.php`. The default XAMPP database values are `localhost`, database `homeease_ai`, user `root`, blank password.
+6. Copy config.example.php and rename the copy to config.php. Then Open `config.php`. The default XAMPP database values are `localhost`, database `homeease_ai`, user `root`, blank password.
 7. Open `http://localhost/HomeEase-AI/` in Chrome.
 8. Create an account and log in.
 
